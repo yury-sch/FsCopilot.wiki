@@ -27,6 +27,11 @@ However, there are several common methods and tools you can use to approximate a
 
 ![FS Copilot](https://raw.githubusercontent.com/yury-sch/FsCopilot/refs/heads/main/behaviors.jpg) 
 
+Sometimes an element doesn’t have a direct link to a variable or event, but you can still find the variables it uses in the code.
+You’ll need to know a bit of programming — or just count on your luck 🙂
+
+![FS Copilot](https://raw.githubusercontent.com/yury-sch/FsCopilot/refs/heads/main/behaviors2.jpg) 
+
 ---
 
 ### 🧩 Method 2: Inspecting Aircraft Files  
