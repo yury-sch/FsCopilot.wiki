@@ -2,6 +2,17 @@
 
 This page explains how to create and use **`definitions`** (`.yaml` files) in **FS Copilot**, which describe how to read and write simulation variables and events in **Microsoft Flight Simulator**.
 
+## 🧑‍💻 Developer Mode
+
+Before creating or testing your own **YAML definitions**, you should know that **FS Copilot** includes a built-in **Developer Mode** for quickly testing variable mappings and synchronization logic.  
+You can enable it by launching the app with the `--dev` argument:
+
+```cmd
+> .\FsCopilot.exe --dev
+```
+
+This mode provides a developer-friendly interface to inspect live data updates, preview get / set variable behavior, and debug control mappings.
+
 ## 📘 Overview
 
 A *definition* file tells FS Copilot **which variables to monitor** (`get:`) on one client and **how to update them** (`set:`) on others.  
