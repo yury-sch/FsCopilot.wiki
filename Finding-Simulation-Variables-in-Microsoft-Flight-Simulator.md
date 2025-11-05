@@ -25,12 +25,29 @@ However, there are several common methods and tools you can use to approximate a
 4. Hover the mouse over a cockpit switch or knob, then press **Ctrl + G**.  
 5. The Behavior window will show the logic related to this element, bonded variables and events.
 
-![FS Copilot](https://raw.githubusercontent.com/yury-sch/FsCopilot/refs/heads/main/behaviors.jpg) 
+![MSFS Behaviors](https://raw.githubusercontent.com/yury-sch/FsCopilot/refs/heads/main/behaviors.jpg) 
 
 Sometimes an element doesn’t have a direct link to a variable or event, but you can still find the variables it uses in the code.
 You’ll need to know a bit of programming — or just count on your luck 🙂
 
-![FS Copilot](https://raw.githubusercontent.com/yury-sch/FsCopilot/refs/heads/main/behaviors2.jpg) 
+![MSFS Behaviors](https://raw.githubusercontent.com/yury-sch/FsCopilot/refs/heads/main/behaviors2.jpg) 
+
+The situation becomes more complicated when you’re trying to find variables used inside instruments — which are actually HTML/JS components embedded in the cockpit.
+In the Behaviors window, all you’ll typically see are the H events being used.
+
+![MSFS Behaviors](https://raw.githubusercontent.com/yury-sch/FsCopilot/refs/heads/main/behaviors3.jpg) 
+
+⚠️ H events are not a good source for synchronizing data between clients, because they don’t carry any values. They should only be used as a last resort when no better option exists.
+
+In such cases, you’ll need to open the source code of the instrument itself.
+For example, the KMA28 panel in the Cessna 172 by WB-Sim is located at:
+```
+Community\wbsim-aircraft-c172sp-classic\html_ui\Pages\VCockpit\Instruments\172X\KMA2\KMA28.js
+```
+
+Its code is obfuscated to prevent tampering, but you can use an online JavaScript deobfuscator — for example: https://deobfuscate.io/￼.
+
+***(A code example cannot be provided here due to licensing restrictions.)***
 
 ---
 
