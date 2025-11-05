@@ -10,6 +10,7 @@ You can enable it by launching the app with the `--dev` argument:
 ```cmd
 > .\FsCopilot.exe --dev
 ```
+![FS Copilot dev mode](https://raw.githubusercontent.com/yury-sch/FsCopilot/refs/heads/main/preview_dev.png)
 
 This mode provides a developer-friendly interface to inspect live data updates, preview get / set variable behavior, and debug control mappings.
 
