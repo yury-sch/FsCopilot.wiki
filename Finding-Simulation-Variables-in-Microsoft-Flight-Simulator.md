@@ -20,15 +20,12 @@ However, there are several common methods and tools you can use to approximate a
 
 1. Launch Microsoft Flight Simulator and load your aircraft.  
 2. Enable **Developer Mode**:  
-   *Options → General → Developers → Enable Developer Mode.*  
-3. In the Dev-mode top bar: **Tools → Behavior Debugger**.  
+   *Settings → General → Advanced Options → Developer Mode.*  
+3. In the Dev-mode top bar: **Tools → Behaviors**. You will see all the interactive elements of your aircraft. Otherwise, enable the display of interactive elements in the *Debug → Interaction* menu of the Behaviors window that opens.
 4. Hover the mouse over a cockpit switch or knob, then press **Ctrl + G**.  
-5. The Behavior Debugger shows which SimVar, LVar, or Event is triggered.  
+5. The Behavior window will show the logic related to this element, bonded variables and events.
 
-📸 *Example screenshots:*  
-
-![Behavior Debugger](docs/images/behavior_debugger.png)  
-![Local Variables Tab](docs/images/local_variables.png)
+![FS Copilot](https://raw.githubusercontent.com/yury-sch/FsCopilot/refs/heads/main/behaviors.jpg) 
 
 ---
 
