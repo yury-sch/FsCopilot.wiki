@@ -136,7 +136,7 @@ FS Copilot automatically inserts the last `get` value:
 
 ```yaml
 - get: A:GENERAL ENG FUEL PUMP SWITCH EX1:1, Bool
-  set: "(>K:ELECT_FUEL_PUMP1_SET)"
+  set: (>K:ELECT_FUEL_PUMP1_SET)
 ```
 is equivalent to:
 ```yaml
