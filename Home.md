@@ -26,6 +26,10 @@ Example:
   set: "`${value} (>K:THROTTLE_SET)`"
 ```
 
+> [!WARNING]
+> Keep in mind: **some aircraft variables are read-only by design**.
+> In this case, reading them with `get` is fine, but to change aircraft behavior you must use `set` and call the corresponding event instead.
+
 ## ⚙️ Fields Explained
 
 ### 🟦 `get`
