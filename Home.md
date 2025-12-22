@@ -126,11 +126,11 @@ Example — converting millibars to internal units:
 If you define only `get`, an implicit `set` will be created automatically with the same variable name.
 
 ```yaml
-- get: A:LIGHT NAV
+- get: A:LIGHT NAV, Bool
 ```
 Behaves as if:
 ```yaml
-- get: A:LIGHT NAV
+- get: A:LIGHT NAV, Bool
   set: "`${value} (>A:LIGHT NAV)`"
 ```
 
