@@ -36,6 +36,7 @@ Example:
 The variable to **read** from the simulator.  
 It can refer to:
 - `A:` — Simulation variable (SimVar). This variable requires specify a unit (e.g., feet, knots, percent). See the official unit list: [SimVar Units Reference](https://docs.flightsimulator.com/html/Programming_Tools/SimVars/Simulation_Variable_Units.htm)
+- `B:` — Behavior variable
 - `L:` — Local variable (LVar)
 - `Z:` — Z variable (custom or internal)
 - `H:` — HTML event or cockpit variable  
