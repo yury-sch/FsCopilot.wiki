@@ -39,7 +39,8 @@ It can refer to:
 - `B:` — Behavior variable
 - `L:` — Local variable (LVar)
 - `Z:` — Z variable (custom or internal)
-- `H:` — HTML event or cockpit variable  
+- `H:` — HTML event or cockpit variable
+- `K:` — Key events
 
 Example:
 ```yaml
